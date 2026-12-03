@@ -1,0 +1,47 @@
+# ============================================================================
+# CODERABBIT CONFIGURATION — UMMAT HAJJ UMRAH TOURS & TRAVELS
+# ============================================================================
+version: "2"
+language: "en-US"
+
+reviews:
+  profile: "chill"
+  request_changes_workflow: false
+  high_level_summary: true
+  poem: false
+  collapse_walkthrough: true
+  auto_review:
+    enabled: true
+    drafts: false
+    base_branches:
+      - "main"
+      - "luxury-3d-authentic-redesign"
+      - "sub-ui-ux-enhancements"
+  path_filters:
+    - "!tests/**"
+    - "!scratch/**"
+    - "!docs/**"
+    - "!whatsapp-preview/**"
+    - "!*.min.js"
+  path_instructions:
+    - path: "index.html"
+      instructions: |
+        Strictly enforce WCAG AA contrast (minimum 4.5:1 for normal text).
+        Ensure zero cartoon emojis are added; use bespoke vector SVGs.
+        Preserve sacred Arabic script intact with Amiri font.
+    - path: "js/**/*.js"
+      instructions: |
+        Enforce clean native ES module architecture.
+        Ensure all user-facing strings are localized via I18nLoader.
+        Ensure defensive error handling and XSS prevention via ErrorHandler.
+    - path: "css/**/*.css"
+      instructions: |
+        Ensure all 3D transforms are guarded with @media (hover: hover) and (pointer: fine).
+        Maintain Islamic luxury palette: Royal Emerald (#0B4F3A), Deep Haram Green (#062E22), Warm Gold (#D4AF37).
+  tools:
+    htmlhint:
+      enabled: true
+    stylelint:
+      enabled: true
+    markdownlint:
+      enabled: true
